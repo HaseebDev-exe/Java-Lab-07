@@ -1,0 +1,33 @@
+Producer started & produced: 1
+Producer waiting...
+Consumer consumed: 1
+Consumer waiting...
+Producer started & produced: 2
+Producer waiting...
+Consumer consumed: 2
+Consumer waiting...
+Producer started & produced: 3
+Consumer consumed: 3
+Producer started & produced: 1
+Producer waiting...
+Consumer consumed: 1
+Consumer waiting...
+Producer started & produced: 2
+Producer waiting...
+Consumer consumed: 2
+Consumer waiting...
+Producer started & produced: 3
+Consumer consumed: 3
+[09:26:37.606] Producer -> START
+[09:26:37.618] Consumer -> START
+[09:26:37.622] Producer -> Produced 1 & NOTIFY Consumer
+[09:26:37.625] Producer -> WAIT (buffer full)
+[09:26:37.627] Consumer -> Consumed 1 & NOTIFY Producer
+[09:26:37.629] Producer -> Produced 2 & NOTIFY Consumer
+[09:26:37.630] Producer -> WAIT (buffer full)
+[09:26:37.631] Consumer -> Consumed 2 & NOTIFY Producer
+[09:26:37.632] Consumer -> WAIT (buffer empty)
+[09:26:37.634] Producer -> Produced 3 & NOTIFY Consumer
+[09:26:37.635] Producer -> STOP
+[09:26:37.636] Consumer -> Consumed 3 & NOTIFY Producer
+[09:26:37.637] Consumer -> STOP
